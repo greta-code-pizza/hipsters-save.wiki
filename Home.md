@@ -1,6 +1,6 @@
 Liste des articles de blog :
 
-- [Les routes]()
+- [Les routes](https://github.com/greta-code-pizza/lobsters/wiki/Les-routes)
 - [La petite histoire de Story](https://github.com/greta-code-pizza/lobsters/wiki/La-petite-histoire-de-story.rb)
 - [Active Support ???](https://github.com/greta-code-pizza/lobsters/wiki/Active-Support-%3F%3F%3F)
 - [Le Monkey Patching](https://github.com/greta-code-pizza/lobsters/wiki/Le-monkey-patching-en-python)
