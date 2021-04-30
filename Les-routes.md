@@ -89,21 +89,21 @@ end
 Admettons que l'on souhaite créer un système de post (Pouvoir créer, éditer et supprimer des messages) En ajoutant simplement cette ligne, rails va générer toutes les routes et les helpers nécessaires au bon fonctionnement d'un CRUD : 
 
  ```ruby
- posts GET    			/posts(.:format) 				posts#index
+ posts GET    			/posts(.:format) 			posts#index
  
- POST   					/posts(.:format)				posts#create
+ POST   			/posts(.:format)			posts#create
  
- new_post GET   			/posts/new(.:format)			posts#new
+ new_post GET   		/posts/new(.:format)			posts#new
  
  edit_post GET    		/posts/:id/edit(.:format)		posts#edit
  
  post GET    			/posts/:id(.:format)			posts#show
  
- PATCH  					/posts/:id(.:format)			posts#update
+ PATCH  			/posts/:id(.:format)			posts#update
  
- PUT    					/posts/:id(.:format)			posts#update
+ PUT    			/posts/:id(.:format)			posts#update
  
- DELETE 					/posts/:id(.:format)			posts#destroy
+ DELETE 			/posts/:id(.:format)			posts#destroy
  ```
 
 Il faudra ensuite créer les contrôleurs, méthodes et vues correspondantes.
