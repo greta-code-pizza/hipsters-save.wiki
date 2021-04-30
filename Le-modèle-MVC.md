@@ -14,6 +14,9 @@ C’est la logique du code pour la prise de décision. C’est le composant qui 
 
 La représentation ci-dessous illustre les relations entre les composants du modèle MVC. 
 
+![](https://raw.githubusercontent.com/greta-code-pizza/lobsters/master/.wiki/architecture-mvc.jpg)
+
+
 **Implémentation du modèle MVC dans Ruby on Rails**
 
 Le modèle MVC est l'architecture système au cœur du framework Rails pour le développement de logiciels.
