@@ -64,7 +64,7 @@ L’utilisation d’un framework ORM demande souvent pas mal de configuration. C
 
 Par défaut ActiveRecord utilise certaines conventions de nommage pour savoir comment créer le mappage entre les modèles et les différentes tables. Rails mettra vos noms de classes au pluriel afin de trouver la table de base de données correspondantes. En suivant cette logique une classe du nom de `User` devrait avoir une table du nom de `users`. Les outils de pluralisation de Rails sont très puissants, ils peuvent pluraliser ou singulariser des mots réguliers et irréguliers. Lorsque vous utilisez des noms de classe composés de deux mots ou plus, le nom de la classe doit suivre les conventions de Ruby en utilisant le **CamelCase** tandis que le nom de la table doit contenir les mots séparés d’un trait de soulignement (**snake_case**). Exemple :
 
-
+<div align="center">
 
 | Model / Class | Table / Schema |
 | ------------- | -------------- |
@@ -72,7 +72,7 @@ Par défaut ActiveRecord utilise certaines conventions de nommage pour savoir co
 | Article       | articles       |
 | BookCategory  | book_categorys |
 
-
+</div>
 
 Il existe aussi des conventions de nommage pour les colonnes dans les tables en base de données.
 
