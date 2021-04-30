@@ -6,3 +6,4 @@ Liste des articles de blog :
 - [I18n](https://github.com/greta-code-pizza/lobsters/wiki/I18n)
 - [Le Monkey Patching](https://github.com/greta-code-pizza/lobsters/wiki/Le-monkey-patching-en-python)
 - [La petite histoire de Story](https://github.com/greta-code-pizza/lobsters/wiki/La-petite-histoire-de-story.rb)
+- [ActiveRecords](https://github.com/greta-code-pizza/lobsters/wiki/ActiveRecords--Kesako)
