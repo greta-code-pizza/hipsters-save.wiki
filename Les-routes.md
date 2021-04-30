@@ -70,7 +70,7 @@ L’exemple du dessus ne prend cependant qu'un seul argument : un hash, qui est 
 
 Si cette route reçoit la requête correspondante, à savoir `/newest` le route va s'occuper de chercher le fichier `Controller` correspondant nommé `app/controllers/home_controller.rb` (La convention de nommage doit être respectée à la création du fichier `controller` sinon le système de Rails ne trouvera pas le fichier) pour y exécuter la méthode `newest`.
 
-A l'exécution de la méthode `newest` , par défaut, Rails va toujours essayer de charger une vue (dans ce cas `app/views/home/newest.html.erb` qui doit exister et avoir le bon nom sous peine d’erreur la aussi.) cependant il est possible d'outrepasser le comportement par défaut en changeant le contenu de la méthode `newest` afin de par exemple diriger vers une autre vue, faire une redirection ou bien encore de renvoyer de de la donnée sous forme JSON.
+A l'exécution de la méthode `newest` , par défaut, Rails va toujours essayer de charger une vue (dans ce cas `app/views/home/newest.html.erb` qui doit exister et avoir le bon nom sous peine d’erreur la aussi.) cependant il est possible d'outrepasser le comportement par défaut en changeant le contenu de la méthode `newest` afin de par exemple diriger vers une autre vue, faire une redirection ou bien encore de renvoyer de la donnée sous forme JSON.
 
 
 
