@@ -104,7 +104,7 @@ rails db:rollback
 
 
 
-		#### Modification :
+#### Modification :
 
 ​	change_column
 
@@ -118,7 +118,7 @@ rails db:rollback
 
 
 
-	#### Suppression :
+#### Suppression :
 
 ​	drop_table
 
