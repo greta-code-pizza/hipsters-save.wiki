@@ -64,15 +64,15 @@ L’utilisation d’un framework ORM demande souvent pas mal de configuration. C
 
 Par défaut ActiveRecord utilise certaines conventions de nommage pour savoir comment créer le mappage entre les modèles et les différentes tables. Rails mettra vos noms de classes au pluriel afin de trouver la table de base de données correspondantes. En suivant cette logique une classe du nom de `User` devrait avoir une table du nom de `users`. Les outils de pluralisation de Rails sont très puissants, ils peuvent pluraliser ou singulariser des mots réguliers et irréguliers. Lorsque vous utilisez des noms de classe composés de deux mots ou plus, le nom de la classe doit suivre les conventions de Ruby en utilisant le **CamelCase** tandis que le nom de la table doit contenir les mots séparés d’un trait de soulignement (**snake_case**). Exemple :
 
-<div align="center">
 
-| Model / Class | Table / Schema |
-| ------------- | -------------- |
-| User          | ursers         |
-| Article       | articles       |
-| BookCategory  | book_categorys |
 
-</div>
+| Model / Class | Table / Schema  |
+| ------------- | --------------- |
+| User          | ursers          |
+| Article       | articles        |
+| BookCategory  | book_categories |
+
+
 
 Il existe aussi des conventions de nommage pour les colonnes dans les tables en base de données.
 
@@ -139,7 +139,7 @@ puts b.name # expected "a book"
 
 ### create
 
-Les objets ActiveRecord peuvent être créés à partir d'un hachage, d'un bloc ou avoir leurs attributs définis manuellement après la création. Pour l'exemple nous utiliseront des pokemon qui auront deux attributs un `name` et un `type` l'appel à la méthode `create` sauvegardera un nouvel enregistrement :
+Les objets ActiveRecord peuvent être créés à partir d'un hachage, d'un bloc ou avoir leurs attributs définis manuellement après la création. Pour l'exemple, nous utiliserons des pokemon qui auront deux attributs un `name` et un `type` l'appel à la méthode `create` sauvegardera un nouvel enregistrement :
 
 ```ruby
 pokemon = Pokemon.create(name: "pikachu", type: "electric")
@@ -217,7 +217,7 @@ ratata.destroy
 Pokemon.destroy_by(name: "ratata")
 ```
 
-et voilà une bonne chose de faites, si nous voulons supprimer tout les pokemon on peut utiliser :
+et voilà une bonne chose de faite, si nous voulons supprimer tout les pokemon on peut utiliser :
 
 ```ruby
 Pokemon.destroy_all
@@ -227,7 +227,7 @@ Pokemon.destroy_all
 
 ## validations
 
-ActiveRecord permet aussi de valider le contenu de vos modèles avant de les envoyer en base de données, il contientt pas mal de méthode encore une fois qui permettent de verifier si la valeur d'un attribut n'est pas vide si il suit un format spécifique indiqué ou bien si il est unique il va vérifier si il n'est pas déjà enregistrer. ActiveRecord renverra false si la données ne lui parait pas correct :
+ActiveRecord permet aussi de valider le contenu de vos modèles avant de les envoyer en base de données, il contient pas mal de méthode encore une fois qui permet de vérifier si la valeur d'un attribut n'est pas vide s'il suit un format spécifique indiqué ou bien s'il est unique, il va vérifier s'il n'est pas déjà enregistré. ActiveRecord renverra false si la donnée ne lui parait pas correct :
 
 ```ruby
 class Pokemon < ApplicationRecord
@@ -248,13 +248,13 @@ Pour en savoir plus vous pouvez aller voir sur [ActiveRecord validations guide](
 
 ## callbacks
 
-les `CallBacks` de ActiveRecord vous permettent de lier du code à certains événement dy cycle de vie de vos modèles comme la  création d'un nouvel enregistrement la suppresion ou autre. vous pouvez en savoir plus sur les callbacks en allan voir sur [ActiveRecord callbacks](https://guides.rubyonrails.org/active_record_callbacks.html).
+les `CallBacks` de ActiveRecord vous permettent de lier du code à certains événement du cycle de vie de vos modèles comme la création d'un nouvel enregistrement la suppression ou autre. vous pouvez en savoir plus sur les callbacks en allant voir sûr [ActiveRecord callbacks](https://guides.rubyonrails.org/active_record_callbacks.html).
 
 <div id="migration" />
 
 ## migrations
 
-Rails nous permes aussi de gérer un schéma de base de données appelé migrations. Les migrations sont des fichiers indiquant le schéma d'une table qui peut être prit en charge sur n'importe qu'elle base de donnée utilisnt ActiveRecord. Petit exemple :
+Rails nous permet aussi de gérer un schéma de base de données appelé migrations. Les migrations sont des fichiers indiquant le schéma d'une table qui peut être pris en charge sur n'importe quelle base de données utilisant ActiveRecord. Petit exemple :
 
 ```ruby
 class CreatePokemon < ActiveRecord::Migration[6.0]
@@ -289,7 +289,7 @@ rails db:rollback
 
 ## conclusion
 
-Pour conclure nous pouvons dire que l'ActiveRecord est quand même bien pratique si l'on pouvait tout résumer on dirait qu'il est le M de MVC qu'il s'occupe de la gestion des tables il apporte tout un tas de fonctionnnalités permettant de traiter les données à la façon orienté objet.
+Pour conclure nous pouvons dire que l'ActiveRecord est quand même bien pratique si l'on pouvait tout résumer on dirait qu'il est le M de MVC qu'il s'occupe de la gestion des tables il apporte tout un tas de fonctionnalité permettant de traiter les données à la façon orientée objet.
 
 
 
