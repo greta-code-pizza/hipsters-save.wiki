@@ -7,3 +7,4 @@ Liste des articles de blog :
 - [Le Monkey Patching](https://github.com/greta-code-pizza/lobsters/wiki/Le-monkey-patching-en-python)
 - [La petite histoire de Story](https://github.com/greta-code-pizza/lobsters/wiki/La-petite-histoire-de-story.rb)
 - [ActiveRecords](https://github.com/greta-code-pizza/lobsters/wiki/ActiveRecords--Kesako)
+- [Audit qualité](https://github.com/greta-code-pizza/hipsters/wiki/Audit-qualit%C3%A9-hipsters)
