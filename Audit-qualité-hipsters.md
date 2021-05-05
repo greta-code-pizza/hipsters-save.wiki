@@ -30,7 +30,7 @@ Il comporte 71 méthodes (max: 20)
 
 Le fichier comporte une méthode du nom de `search_for_user!` qui possède 116 lignes de codes (max: 25)
 
-### Sponge.rb :
+### Sponge.rb :
 
 Le fichier comporte une méthode du nom de `fetch` qui possède 112 lignes de codes (max: 25)
 
@@ -62,7 +62,7 @@ Les duplications impactent aussi la maintenabilité même s'ils sont moins impor
 
 
 
-### Replies_controller.rb :
+### Replies_controller.rb :
 
 Le fichier comporte trois méthodes similaires.
 
@@ -96,7 +96,7 @@ ligne 29 à 33 :
                  .story_replies_for(@user.id)
 ```
 
-### Comment.rb :
+### Comment.rb :
 
 Le fichier comporte trois méthodes similaires. Dont une qui est similaire à une méthode présente dans un autre fichier !
 
@@ -186,7 +186,7 @@ ligne 264 à 267 :
 
 <div id="priority"></div>
 
-## Fichiers prioritaires :
+## Fichiers prioritaires :
 
 Afin des définir les fichiers prioritaires pour le refactoring nous prendrons en compte le nombre de ticket que codeclimate à attribué à ce fichier ainsi que ça note (de **C** à **F**) et le nombre de ligne de code.
 
@@ -216,7 +216,7 @@ Afin des définir les fichiers prioritaires pour le refactoring nous prendrons e
 
 <div id="sql"></div>
 
-## Injection sql :
+## Injection sql :
 
 Les injections sql peuvent poser de gros problèmes de sécurité nous utiliserons codacy pour relevé les endroits ou des injections sql sont possible.
 
@@ -236,7 +236,7 @@ ligne 145 :
 "(#{story_text_match_sql}) DESC"))
 ```
 
-### Traffic_helper.rb :
+### Traffic_helper.rb :
 
 ligne 22 :
 
@@ -250,7 +250,7 @@ ligne 48 :
 select
 ```
 
-### Comment.rb :
+### Comment.rb :
 
 ligne 324 :
 
@@ -268,6 +268,6 @@ ligne 62 :
 
 <div id="mass"></div>
 
-## Affectation de masse (Mass Assignement) :
+## Affectation de masse (Mass Assignement) :
 
 Codacy nous montre aussi que l'affectation de masse n'a pas été pris en compte lors de la construction du projet. Il serait judicieux de rajouter un `attr_accessible` sur chaque model de l'application.
