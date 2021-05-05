@@ -250,7 +250,7 @@ ligne 48 :
 select
 ```
 
-### Comment.rb :
+### Comment.rb :
 
 ligne 324 :
 
