@@ -30,7 +30,7 @@ Il comporte 71 méthodes (max: 20)
 
 Le fichier comporte une méthode du nom de `search_for_user!` qui possède 116 lignes de codes (max: 25)
 
-### Sponge.rb :
+### Sponge.rb :
 
 Le fichier comporte une méthode du nom de `fetch` qui possède 112 lignes de codes (max: 25)
 
@@ -62,7 +62,7 @@ Les duplications impactent aussi la maintenabilité même s'ils sont moins impor
 
 
 
-### Replies_controller.rb :
+### Replies_controller.rb :
 
 Le fichier comporte trois méthodes similaires.
 
@@ -96,7 +96,7 @@ ligne 29 à 33 :
                  .story_replies_for(@user.id)
 ```
 
-### Comment.rb :
+### Comment.rb :
 
 Le fichier comporte trois méthodes similaires. Dont une qui est similaire à une méthode présente dans un autre fichier !
 
@@ -216,7 +216,7 @@ Afin des définir les fichiers prioritaires pour le refactoring nous prendrons e
 
 <div id="sql"></div>
 
-## Injection sql :
+## Injection sql :
 
 Les injections sql peuvent poser de gros problèmes de sécurité nous utiliserons codacy pour relevé les endroits ou des injections sql sont possible.
 
