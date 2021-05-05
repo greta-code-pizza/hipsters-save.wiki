@@ -193,15 +193,26 @@ Afin des définir les fichiers prioritaires pour le refactoring nous prendrons e
 
 
 1. Story.rb -> 822 ligne -> 25 tickets -> **F**
+
 2. Comment.rb -> 419 ligne -> 13 tickets -> **D**
+
 3. User.rb -> 487 ligne -> 3 tickets -> **D**
+
 4. Stories_controller.rb -> 367 ligne -> 9 tickets -> **D**
+
 5. Coments_controller -> 301 ligne -> 9 tickets -> **D**
+
 6. Search.rb -> 184 ligne -> 4 tickets -> **D**
+
 7. Home_controller.rb -> 305 ligne -> 8 tickets -> **C**
+
 8. Application_helper.rb -> 147 ligne -> 8 tickets -> **C**
+
 9. Sponge.rb -> 211 ligne -> 5 tickets -> **C**
+
 10. login_controller -> 166 ligne -> 4 tickets -> **C**
+
+    ![](https://raw.githubusercontent.com/greta-code-pizza/lobsters/master/.wiki/maintability.png)
 
 <div id="sql"></div>
 
