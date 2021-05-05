@@ -186,7 +186,7 @@ ligne 264 à 267 :
 
 <div id="priority"></div>
 
-## Fichiers prioritaires :
+## Fichiers prioritaires :
 
 Afin des définir les fichiers prioritaires pour le refactoring nous prendrons en compte le nombre de ticket que codeclimate à attribué à ce fichier ainsi que ça note (de **C** à **F**) et le nombre de ligne de code.
 
@@ -236,7 +236,7 @@ ligne 145 :
 "(#{story_text_match_sql}) DESC"))
 ```
 
-### Traffic_helper.rb :
+### Traffic_helper.rb :
 
 ligne 22 :
 
@@ -268,6 +268,6 @@ ligne 62 :
 
 <div id="mass"></div>
 
-## Affectation de masse (Mass Assignement) :
+## Affectation de masse (Mass Assignement) :
 
 Codacy nous montre aussi que l'affectation de masse n'a pas été pris en compte lors de la construction du projet. Il serait judicieux de rajouter un `attr_accessible` sur chaque model de l'application.
